@@ -4,6 +4,8 @@
 ***
 ***
 
+![Admin command list](https://github.com/caidol/SUB_Mecha/blob/main/assets/images/adminCommands.png)
+
 ## About:
 ***
 
