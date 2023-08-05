@@ -1,4 +1,4 @@
-# Admin Miscellaneous module 
+# Admin miscellaneous module 
 > -> located in /src/modules/adminmisc.py
 ***
 ***
