@@ -20,4 +20,8 @@ The warn module is also featured as part of other modules such as Blacklist, whe
 
 ### `[warns]`
 
-The `/warns` command 
+The `/warns` command is used to show the warns of a user. The user mention/username/id must be mentioned after this command and the user must be present in the group. If the user has no warns it will be said so but otherwise it will show all the users warns as well as providing the reason for the user's warns.
+
+***
+
+### `[warnlist]`
