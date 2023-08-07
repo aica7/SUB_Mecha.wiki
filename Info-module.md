@@ -30,4 +30,4 @@ The `/chatinfo` command provides information about a chat in a key/value format.
 
 ### `[speedtest]`
 
-The `/speedtest` command will run a speedtest on the bot system to determine the current download and upload speeds. As well as this, it will provide information on the website that the speedtest was carried out on - which is the best returned server. The download and upload speed will be converted to a specific unit depending on the value.
+The `/speedtest` command will run a speedtest on the bot system to determine the current download and upload speeds. As well as this, it will provide information on the website that the speedtest was carried out on - which is the best returned server. The download and upload speed will be converted to a specific unit depending on the value. A value starting at 0 is incremented each time as the size is divided by 2^10 (1024 bits) whilst the size is still greater than the power and then once this condition is false mapping it to the correct unit which is contained in a dictionary with the incremented value to unit key/value pair.
