@@ -4,6 +4,8 @@
 ***
 > -> located in /src/modules/info.py
 
+![Admin command list](https://github.com/caidol/SUB_Mecha/blob/main/assets/images/infocommands.png)
+
 ***
 ## About
 ***
@@ -16,16 +18,16 @@ The info module provides useful information about a user, a chat or the system (
 
 ### `[info]`
 
-The `/info` command provides information about a user in a key/value format. The argument for the user must be provided and then the user id will be extracted to provide the user information. Otherwise, if no argument is provided then it will return the information on the current user. 
+The `/info` command provides information about a user in a key/value format. All the provided information is the `type/id/username/firstname/lastname/language/is_premium`. The argument for the user must be provided and then the user id will be extracted to provide the user information. Otherwise, if no argument is provided then it will return the information on the current user. 
 
 ***
 
 ### `[chatinfo]`
 
-The `/chatinfo` command provides information about a cha in a key/value format. The argument for the chat must be provided only as the chat id. Otherwise, if no argument is provided then it will return the information on the current chat.
+The `/chatinfo` command provides information about a chat in a key/value format. All the provided information is the `type/id/title/description/member_count/invite_link`. The argument for the chat must be provided only as the chat id. Otherwise, if no argument is provided then it will return the information on the current chat.
 
 ***
 
 ### `[speedtest]`
 
-The `/speedtest` command will run a speedtest on the bot system to determine the current download and upload speeds. As well as this, it will provide information on the website that the speedtest was carried out on.
+The `/speedtest` command will run a speedtest on the bot system to determine the current download and upload speeds. As well as this, it will provide information on the website that the speedtest was carried out on - which is the best returned server. The download and upload speed will be converted to a specific unit depending on the value.
